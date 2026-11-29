@@ -180,10 +180,10 @@
   <programme start="20261130040000 +0800" stop="20261130055900 +0800" channel="cctv1">
     <title lang="zh">新闻直播间</title>
   </programme>
-  <programme start="20261130055900 +0800" stop="20261130060000 +0800" channel="cctv1">
+  <programme start="20261130055900 +0800" stop="20261130062500 +0800" channel="cctv1">
     <title lang="zh">新闻直播间</title>
   </programme>
-  <programme start="20261130060000 +0800" stop="20261130083600 +0800" channel="cctv1">
+  <programme start="20261130062500 +0800" stop="20261130083600 +0800" channel="cctv1">
     <title lang="zh">朝闻天下</title>
   </programme>
   <programme start="20261130083600 +0800" stop="20261130092200 +0800" channel="cctv1">
