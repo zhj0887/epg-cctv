@@ -175,7 +175,7 @@
     <title lang="zh">晚间新闻</title>
   </programme>
   <programme start="20261211021000 +0800" stop="20261211024000 +0800" channel="cctv1">
-    <title lang="zh">农耕探文明-2026-13</title>
+    <title lang="zh">农耕探文明-2026-10</title>
   </programme>
   <programme start="20261211024000 +0800" stop="20261211024500 +0800" channel="cctv1">
     <title lang="zh">非遗里的中国-MV</title>
@@ -1365,13 +1365,13 @@
   <programme start="20261210180000 +0800" stop="20261210210000 +0800" channel="cctv5">
     <title lang="zh">WTT总决赛2026-单打1/8决赛等</title>
   </programme>
-  <programme start="20261210210000 +0800" stop="20261210213000 +0800" channel="cctv5">
+  <programme start="20261210210000 +0800" stop="20261210220000 +0800" channel="cctv5">
     <title lang="zh">体坛零距离(4K)</title>
   </programme>
-  <programme start="20261210213000 +0800" stop="20261210220500 +0800" channel="cctv5">
+  <programme start="20261210220000 +0800" stop="20261210223000 +0800" channel="cctv5">
     <title lang="zh">体育世界</title>
   </programme>
-  <programme start="20261210220500 +0800" stop="20261210230500 +0800" channel="cctv5">
+  <programme start="20261210223000 +0800" stop="20261210230500 +0800" channel="cctv5">
     <title lang="zh">足球之夜</title>
   </programme>
   <programme start="20261210230500 +0800" stop="20261211000500 +0800" channel="cctv5">
@@ -1602,17 +1602,17 @@
   <programme start="20261211103000 +0800" stop="20261211120000 +0800" channel="cctv5plus">
     <title lang="zh">2026/2027意大利足球甲级联赛-第14轮 （弗罗西诺内—国际米兰）（4K）</title>
   </programme>
-  <programme start="20261211120000 +0800" stop="20261211145000 +0800" channel="cctv5plus">
+  <programme start="20261211120000 +0800" stop="20261211150000 +0800" channel="cctv5plus">
     <title lang="zh">WTT总决赛2026-混双半决赛、单打1/8决赛1</title>
   </programme>
-  <programme start="20261211145000 +0800" stop="20261211151000 +0800" channel="cctv5plus">
-    <title lang="zh">实况录像-精彩一刻-2026年蹦床世界杯 意大利里乔内站 中国队两金一银</title>
+  <programme start="20261211150000 +0800" stop="20261211163000 +0800" channel="cctv5plus">
+    <title lang="zh">第16届春兰杯世界职业围棋锦标赛-半决赛 </title>
   </programme>
-  <programme start="20261211151000 +0800" stop="20261211154000 +0800" channel="cctv5plus">
+  <programme start="20261211163000 +0800" stop="20261211164000 +0800" channel="cctv5plus">
+    <title lang="zh">实况录像-2026/2027赛季斯诺克国际锦标赛 塔猜亚的147</title>
+  </programme>
+  <programme start="20261211164000 +0800" stop="20261211171100 +0800" channel="cctv5plus">
     <title lang="zh">2026/2027德国足球甲级联赛-第12轮集锦（4K）</title>
-  </programme>
-  <programme start="20261211154000 +0800" stop="20261211171100 +0800" channel="cctv5plus">
-    <title lang="zh">实况录像-2026/2027赛季斯诺克英国锦标赛 3</title>
   </programme>
   <programme start="20261211171100 +0800" stop="20261211184000 +0800" channel="cctv5plus">
     <title lang="zh">国际足球赛场-26-27赛季法甲联赛第13轮 特鲁瓦—里昂（4K）</title>
@@ -4297,7 +4297,7 @@
     <title lang="zh">奥林匹克典藏-亚运篇 杭州亚运会 女子排球决赛 中国队-日本队</title>
   </programme>
   <programme start="20261211141500 +0800" stop="20261211151500 +0800" channel="cctv16">
-    <title lang="zh">米兰荣耀-自由式滑雪女子U型场地技巧</title>
+    <title lang="zh">米兰荣耀-自由式滑雪女子空中技巧</title>
   </programme>
   <programme start="20261211151500 +0800" stop="20261211154500 +0800" channel="cctv16">
     <title lang="zh">体坛零距离-2026-36</title>
@@ -4312,7 +4312,7 @@
     <title lang="zh">2026年世界羽联世界巡回赛总决赛-小组赛 3</title>
   </programme>
   <programme start="20261211200000 +0800" stop="20261211202700 +0800" channel="cctv16">
-    <title lang="zh">实况录像（奥林匹克）-2026/2027赛季短道速滑世界巡回赛 中国上海站</title>
+    <title lang="zh">实况录像（奥林匹克）-2026/2027赛季短道速滑世界巡回赛 中国上海站（4K）</title>
   </programme>
   <programme start="20261211202700 +0800" stop="20261211205200 +0800" channel="cctv16">
     <title lang="zh">奥林匹克典藏-北京奥运会体操男子双杠决赛</title>
@@ -5289,11 +5289,8 @@
   <programme start="20261211144400 +0800" stop="20261211152900 +0800" channel="cctvamerica">
     <title lang="zh">我和我的三个姐姐-（四套）-14/38</title>
   </programme>
-  <programme start="20261211152900 +0800" stop="20261211161900 +0800" channel="cctvamerica">
+  <programme start="20261211152900 +0800" stop="20261211162400 +0800" channel="cctvamerica">
     <title lang="zh">远方的家2026-255</title>
-  </programme>
-  <programme start="20261211161900 +0800" stop="20261211162400 +0800" channel="cctvamerica">
-    <title lang="zh">记住乡愁-片段展播-2025-27</title>
   </programme>
   <programme start="20261211162400 +0800" stop="20261211171000 +0800" channel="cctvamerica">
     <title lang="zh">兵自风中来第19集</title>
