@@ -151,7 +151,7 @@
     <title lang="zh">新闻联播</title>
   </programme>
   <programme start="20261218193800 +0800" stop="20261218200700 +0800" channel="cctv1">
-    <title lang="zh">焦点访谈</title>
+    <title lang="zh">运筹帷幄谋大势 自信从容显担当</title>
   </programme>
   <programme start="20261218200700 +0800" stop="20261218214900 +0800" channel="cctv1">
     <title lang="zh">宗师列传·先秦诸子传-庄子</title>
@@ -364,7 +364,7 @@
     <title lang="zh">焦点访谈</title>
   </programme>
   <programme start="20261220200500 +0800" stop="20261220214400 +0800" channel="cctv1">
-    <title lang="zh">专题节目-1</title>
+    <title lang="zh">中华考工记（第二季）-2</title>
   </programme>
   <programme start="20261220214400 +0800" stop="20261220220000 +0800" channel="cctv1">
     <title lang="zh">三餐四季-宣传片</title>
@@ -708,10 +708,16 @@
   <programme start="20261220213000 +0800" stop="20261220221600 +0800" channel="cctv2">
     <title lang="zh">中国经济大讲堂-2026-49</title>
   </programme>
-  <programme start="20261220221600 +0800" stop="20261220230800 +0800" channel="cctv2">
+  <programme start="20261220221600 +0800" stop="20261220221900 +0800" channel="cctv2">
+    <title lang="zh">第三届中国ESG榜样盛典-《我们的ESG答卷》-3</title>
+  </programme>
+  <programme start="20261220221900 +0800" stop="20261220222300 +0800" channel="cctv2">
+    <title lang="zh">第三届中国ESG榜样盛典-《我们的ESG答卷》-4</title>
+  </programme>
+  <programme start="20261220222300 +0800" stop="20261220231400 +0800" channel="cctv2">
     <title lang="zh">南海Ⅰ号第二季2-47分30秒版</title>
   </programme>
-  <programme start="20261220230800 +0800" stop="20261221010800 +0800" channel="cctv2">
+  <programme start="20261220231400 +0800" stop="20261221011400 +0800" channel="cctv2">
     <title lang="zh">一槌定音-2026-45</title>
   </programme>
   <programme start="20261218002400 +0800" stop="20261218011000 +0800" channel="cctv3">
@@ -2329,25 +2335,25 @@
     <title lang="zh">本集提要-心诉-第3集</title>
   </programme>
   <programme start="20261219193000 +0800" stop="20261219202700 +0800" channel="cctv8">
-    <title lang="zh">心诉3/30</title>
+    <title lang="zh">心诉第3集</title>
   </programme>
   <programme start="20261219202700 +0800" stop="20261219203200 +0800" channel="cctv8">
     <title lang="zh">本集提要-心诉-第4集</title>
   </programme>
   <programme start="20261219203200 +0800" stop="20261219213000 +0800" channel="cctv8">
-    <title lang="zh">心诉4/30</title>
+    <title lang="zh">心诉第4集</title>
   </programme>
   <programme start="20261219213000 +0800" stop="20261219213500 +0800" channel="cctv8">
     <title lang="zh">本集提要-广州风云-第7集</title>
   </programme>
   <programme start="20261219213500 +0800" stop="20261219222500 +0800" channel="cctv8">
-    <title lang="zh">广州风云7/36</title>
+    <title lang="zh">广州风云第7集</title>
   </programme>
   <programme start="20261219222500 +0800" stop="20261219222700 +0800" channel="cctv8">
     <title lang="zh">本集提要-广州风云-第8集</title>
   </programme>
   <programme start="20261219222700 +0800" stop="20261219231700 +0800" channel="cctv8">
-    <title lang="zh">广州风云8/36</title>
+    <title lang="zh">广州风云第8集</title>
   </programme>
   <programme start="20261219231700 +0800" stop="20261220000500 +0800" channel="cctv8">
     <title lang="zh">主角第33集</title>
@@ -3574,7 +3580,7 @@
     <title lang="zh">天气预报</title>
   </programme>
   <programme start="20261218193800 +0800" stop="20261218200000 +0800" channel="cctv13">
-    <title lang="zh">运筹帷幄谋大事 自信从容显担当</title>
+    <title lang="zh">运筹帷幄谋大势 自信从容显担当</title>
   </programme>
   <programme start="20261218200000 +0800" stop="20261218210000 +0800" channel="cctv13">
     <title lang="zh">东方时空</title>
@@ -4053,13 +4059,13 @@
   <programme start="20261220093500 +0800" stop="20261220105100 +0800" channel="cctv15">
     <title lang="zh">民歌·中国-2026-29</title>
   </programme>
-  <programme start="20261220105100 +0800" stop="20261220120900 +0800" channel="cctv15">
+  <programme start="20261220105100 +0800" stop="20261220120600 +0800" channel="cctv15">
     <title lang="zh">精彩音乐汇-2026-650</title>
   </programme>
-  <programme start="20261220120900 +0800" stop="20261220133700 +0800" channel="cctv15">
+  <programme start="20261220120600 +0800" stop="20261220133400 +0800" channel="cctv15">
     <title lang="zh">CCTV音乐厅-唱享中国—智造美好品质 通达幸福生活</title>
   </programme>
-  <programme start="20261220133700 +0800" stop="20261220154300 +0800" channel="cctv15">
+  <programme start="20261220133400 +0800" stop="20261220154300 +0800" channel="cctv15">
     <title lang="zh">影视留声机-2026-78-经典电影欣赏《她俩和他俩》</title>
   </programme>
   <programme start="20261220154300 +0800" stop="20261220165900 +0800" channel="cctv15">
@@ -4738,7 +4744,7 @@
     <title lang="zh">中国新闻</title>
   </programme>
   <programme start="20261219043000 +0800" stop="20261219050000 +0800" channel="cctveurope">
-    <title lang="zh">国宝发现-2026-50</title>
+    <title lang="zh">华人故事-2026-51</title>
   </programme>
   <programme start="20261219050000 +0800" stop="20261219052600 +0800" channel="cctveurope">
     <title lang="zh">中国缘-2026-60</title>
