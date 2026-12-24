@@ -681,13 +681,13 @@
   <programme start="20261226170200 +0800" stop="20261226173200 +0800" channel="cctv2">
     <title lang="zh">精品财经纪录-食面八方7</title>
   </programme>
-  <programme start="20261226173200 +0800" stop="20261226175700 +0800" channel="cctv2">
+  <programme start="20261226173200 +0800" stop="20261226180000 +0800" channel="cctv2">
+    <title lang="zh">精品财经纪录-黄河味道1</title>
+  </programme>
+  <programme start="20261226180000 +0800" stop="20261226182500 +0800" channel="cctv2">
     <title lang="zh">无辣不欢1-22分版</title>
   </programme>
-  <programme start="20261226175700 +0800" stop="20261226183000 +0800" channel="cctv2">
-    <title lang="zh">精品财经纪录-无辣不欢5</title>
-  </programme>
-  <programme start="20261226183000 +0800" stop="20261226200000 +0800" channel="cctv2">
+  <programme start="20261226182500 +0800" stop="20261226200000 +0800" channel="cctv2">
     <title lang="zh">AI创造力之夜-1</title>
   </programme>
   <programme start="20261226200000 +0800" stop="20261226203000 +0800" channel="cctv2">
@@ -1261,10 +1261,10 @@
     <title lang="zh">中国文艺-致敬经典2026-52</title>
   </programme>
   <programme start="20261226190000 +0800" stop="20261226193000 +0800" channel="cctv4">
-    <title lang="zh">中国新闻</title>
+    <title lang="zh">中国缘-2026-64</title>
   </programme>
   <programme start="20261226193000 +0800" stop="20261226200000 +0800" channel="cctv4">
-    <title lang="zh">今日亚洲</title>
+    <title lang="zh">中国缘-2026-65</title>
   </programme>
   <programme start="20261226200000 +0800" stop="20261226203000 +0800" channel="cctv4">
     <title lang="zh">藏不住的好去处-12</title>
