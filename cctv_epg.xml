@@ -774,17 +774,20 @@
   <programme start="20270101211100 +0800" stop="20270101224200 +0800" channel="cctv3">
     <title lang="zh">扬帆远航大湾区——2027新年音乐会-1</title>
   </programme>
-  <programme start="20270101224200 +0800" stop="20270102005300 +0800" channel="cctv3">
+  <programme start="20270101224200 +0800" stop="20270102004800 +0800" channel="cctv3">
     <title lang="zh">2027年维也纳新年音乐会-访谈转播</title>
   </programme>
-  <programme start="20270102005300 +0800" stop="20270102013900 +0800" channel="cctv3">
+  <programme start="20270102004800 +0800" stop="20270102013400 +0800" channel="cctv3">
     <title lang="zh">综艺喜乐汇-2027-1 即刻上场 1/24</title>
   </programme>
-  <programme start="20270102013900 +0800" stop="20270102022500 +0800" channel="cctv3">
+  <programme start="20270102013400 +0800" stop="20270102022000 +0800" channel="cctv3">
     <title lang="zh">综艺喜乐汇-2027-2 即刻上场 2/24</title>
   </programme>
-  <programme start="20270102022500 +0800" stop="20270102031200 +0800" channel="cctv3">
+  <programme start="20270102022000 +0800" stop="20270102030700 +0800" channel="cctv3">
     <title lang="zh">综艺喜乐汇-2027-3 即刻上场 3/24</title>
+  </programme>
+  <programme start="20270102030700 +0800" stop="20270102031200 +0800" channel="cctv3">
+    <title lang="zh">综艺喜乐汇-2026-1039 踏地为节</title>
   </programme>
   <programme start="20270102031200 +0800" stop="20270102040300 +0800" channel="cctv3">
     <title lang="zh">综艺喜乐汇-2026-515</title>
@@ -4090,7 +4093,7 @@
     <title lang="zh">民歌·中国-2026-174山水有乡音35</title>
   </programme>
   <programme start="20270102120200 +0800" stop="20270102130500 +0800" channel="cctv15">
-    <title lang="zh">精彩音乐汇-2026-566</title>
+    <title lang="zh">精彩音乐汇-2027-1</title>
   </programme>
   <programme start="20270102130500 +0800" stop="20270102143200 +0800" channel="cctv15">
     <title lang="zh">扬帆远航大湾区——2027新年音乐会-1</title>
@@ -4164,16 +4167,16 @@
   <programme start="20270103182500 +0800" stop="20270103193000 +0800" channel="cctv15">
     <title lang="zh">精彩音乐汇-2027-3</title>
   </programme>
-  <programme start="20270103193000 +0800" stop="20270103210400 +0800" channel="cctv15">
-    <title lang="zh">CCTV音乐厅-2027-1-2027中国爱乐乐团新年音乐会</title>
+  <programme start="20270103193000 +0800" stop="20270103210900 +0800" channel="cctv15">
+    <title lang="zh">CCTV音乐厅-2027-1-中国爱乐乐团2027新年音乐会</title>
   </programme>
-  <programme start="20270103210400 +0800" stop="20270103223000 +0800" channel="cctv15">
+  <programme start="20270103210900 +0800" stop="20270103223500 +0800" channel="cctv15">
     <title lang="zh">CCTV音乐厅-2027-2-中国交响乐团2027新年音乐会</title>
   </programme>
-  <programme start="20270103223000 +0800" stop="20270103232500 +0800" channel="cctv15">
+  <programme start="20270103223500 +0800" stop="20270103233000 +0800" channel="cctv15">
     <title lang="zh">启航2027——中央广播电视总台跨年晚会-1/5</title>
   </programme>
-  <programme start="20270103232500 +0800" stop="20270104012500 +0800" channel="cctv15">
+  <programme start="20270103233000 +0800" stop="20270104013000 +0800" channel="cctv15">
     <title lang="zh">启航2027——中央广播电视总台跨年晚会-2/5</title>
   </programme>
   <programme start="20270101002000 +0800" stop="20270101003500 +0800" channel="cctv16">
